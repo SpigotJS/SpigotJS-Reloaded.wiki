@@ -6,7 +6,7 @@ For this tutorial, we use **RESOURCENAME** as placeholder. Please replace it wit
 2. Inside **scripts/RESOURCENAME**, create a file called **resource.json**, fill this file with following contents:
 ```json
 {
-	"name": "RESOURCENAME"
+	"name": "RESOURCENAME",
 	"main": "script.js",
 	"version": "1.0.0",
 	"author": "REPLACE_ME_WITH_YOUR_NAME",
