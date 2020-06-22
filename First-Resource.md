@@ -1,4 +1,4 @@
-## Creating your first resource
+## Creating the structure
 SpigotJS has a **Resource-System**. Means, every script that you code has a own folder, and a **resource.json** that declares some basic information.
 
 For this tutorial, we use **RESOURCENAME** as placeholder. Please replace it with the name of your choice.
@@ -6,11 +6,14 @@ For this tutorial, we use **RESOURCENAME** as placeholder. Please replace it wit
 2. Inside **scripts/RESOURCENAME**, create a file called **resource.json**, fill this file with following contents:
 ```json
 {
+	"name": "RESOURCENAME"
 	"main": "script.js",
 	"version": "1.0.0",
-	"author": "REPLACE_ME_WITH_YOUR_NAME"
+	"author": "REPLACE_ME_WITH_YOUR_NAME",
+	"startup": true
 }
 ```
+**Disclaimer: "name" and "startup" are optional and not needed**
 3. As you propaply see, we now need a file called **script.js** inside **scripts/RESOURCENAME**. You can name the file how you want, but it must be declared in the resource.json
 4. In the newly created **script.js**, you can now start coding! Here is a small example:
 ```javascript
