@@ -1,1 +1,2 @@
-Welcome to the SpigotJS-Reloaded wiki!
+###  Basics
+- [Installation](https://github.com/SpigotJS/SpigotJS-Reloaded/wiki/Installation "Installation")
