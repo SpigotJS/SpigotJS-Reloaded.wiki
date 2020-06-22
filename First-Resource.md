@@ -1,4 +1,4 @@
-### Creating the structure
+## Creating your first resource
 SpigotJS has a **Resource-System**. Means, every script that you code has a own folder, and a **resource.json** that declares some basic information.
 
 For this tutorial, we use **RESOURCENAME** as placeholder. Please replace it with the name of your choice.
