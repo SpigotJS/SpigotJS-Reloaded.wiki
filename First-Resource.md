@@ -10,6 +10,7 @@ For this tutorial, we use **RESOURCENAME** as placeholder. Please replace it wit
 	"main": "script.js",
 	"version": "1.0.0",
 	"author": "REPLACE_ME_WITH_YOUR_NAME",
+        "requires": [],
 	"startup": true
 }
 ```
