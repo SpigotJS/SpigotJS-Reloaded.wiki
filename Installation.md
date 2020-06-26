@@ -8,6 +8,6 @@ After you got the **Jar-File** of Spigot (or Paper), follow this [guide from Spi
 ## Installing SpigotJS
 After you got your server setted up, go ahead and download the [newest release of SpigotJS.](https://github.com/SpigotJS/SpigotJS-Reloaded/releases/latest "newest release of SpigotJS.")
 Paste the downloaded **Jar-File** into the **plugins/ Folder** of your server.
-Restart your server or execute **/reload**.
+Restart your server and you're good to go.
 
 Congratulations, you successfully installed SpigotJS!
