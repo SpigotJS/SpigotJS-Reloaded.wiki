@@ -56,7 +56,7 @@ resource.json
 	...
 	"vars": {
 		"Bukkit": "js:org.bukkit.Bukkit",
-		"Materials": "js:org.bukkit.Materials",
+		"Material": "js:org.bukkit.Material",
 		"Server": "js:org.bukkit.Bukkit.getServer()",
 		"ConsoleSender": "js:org.bukkit.Bukkit.getServer().getConsoleSender()"
 	}
