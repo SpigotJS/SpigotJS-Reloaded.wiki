@@ -2,4 +2,4 @@
 ### 1. Basics
 * [Installation](https://github.com/SpigotJS/SpigotJS-Reloaded/wiki/Installation)
 * [First Resource](https://github.com/SpigotJS/SpigotJS-Reloaded/wiki/First-Resource)
-* [Resource parameters](https://github.com/SpigotJS/SpigotJS-Reloaded/wiki/Resource-parameters-explained!)
+* [Resource.json parameters](https://github.com/SpigotJS/SpigotJS-Reloaded/wiki/Resource-parameters-explained!)
