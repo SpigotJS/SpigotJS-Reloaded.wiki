@@ -34,7 +34,7 @@ resource.json
 	...
 }
 ```
-As you can see here, any number of different veriable types are accepted, but theres 1 type i didnt include: **Integrated code**. Yes you can integrate simple js code, to be the value of a *var*, making variables extremely dynamic, and useful in almost any case.
+As you can see here, any number of different veriable types are accepted, all able to be accessed by: `objectArg.hello === "there", objectArg.subObject.anotherArgument === "wow", objectArg.depArray[0][2][0][1] === true`, but theres 1 type I didnt include: **Integrated code**. Yes you can integrate simple js code, to be the value of a *var*, making variables extremely dynamic, and useful in almost any case.
 
 Ex:
 ```json
