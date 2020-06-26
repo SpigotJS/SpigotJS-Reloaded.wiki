@@ -48,7 +48,7 @@ resource.json
 }
 ```
 
-Seen here, its quite obvious that the variable codeResult inside your script, will then be the result of the code `js:1 + 1` or simply `2`, now this was just a simple example, lets try something a bit different:
+So here, as a result of prefixing a string with `js:` the variable codeResult inside your script, will then be the result of the code `1 + 1` or simply `2`, now this was just a simple example, lets try something a bit different:
 
 ```json
 resource.json
