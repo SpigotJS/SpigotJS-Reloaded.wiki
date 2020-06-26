@@ -6,19 +6,13 @@ For this tutorial, we use **RESOURCENAME** as placeholder. Please replace it wit
 2. Inside **scripts/RESOURCENAME**, create a file called **resource.json**, fill this file with following contents:
 ```json
 {
-	"name": "RESOURCENAME", // this is the name that will be used in require(<module>)
-	"main": "script.js", // main script that ruins when startup happens or when required
-	"version": "1.0.0", // script version
-	"author": "REPLACE_ME_WITH_YOUR_NAME", // thats you
-        "requires": [], // list of other modules names that are required before this module runs
-	"vars": { // additional variables, usually prefixed with "$" to signify additional argument
-		"string": "i am a simple string",
-		"jsCodeResult": "js:Math.round(3.14159)", // -> 3
-		"int": 543,
-		"dec": 543.382,
-		"boolean": true
-	},
-	"startup": true // tel the plugin whether to run this module (script in main parameter) on startup
+	"name": "RESOURCE_NAME_HERE",
+	"main": "script.js",
+	"version": "1.0.0",
+	"author": "REPLACE_ME_WITH_YOUR_NAME",
+        "requires": [],
+	"vars": {},
+	"startup": true
 }
 ```
 **Disclaimer: "name", "startup", "requires", and "vars" are optional and not needed**
